@@ -1,3 +1,6 @@
+## 料金について
+https://github.com/myantyuWorld/template-vue-frontend/issues/12#issue-1535928263
+
 ## AWS Copilot CLI
 https://aws.github.io/copilot-cli/ja/docs/overview/
 
