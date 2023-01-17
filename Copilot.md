@@ -12,7 +12,7 @@ copilot svc logs --follow
 ```
 
 ## CI/CD パイプラインを自動的に構築し、Git リポジトリへのコードのプッシュだけでデプロイできるようにする
-TBD
+https://qiita.com/methimo/items/bd08ec0766dfa739e922#3-codepipeline%E3%82%92%E4%BD%9C%E6%88%90%E3%81%97%E3%81%A6cicd%E3%81%A3%E3%81%BD%E3%81%8F%E3%81%99%E3%82%8B
 
 ---
 
