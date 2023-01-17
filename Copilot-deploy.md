@@ -6,16 +6,16 @@ https://aws.amazon.com/jp/blogs/news/automatically-deploying-your-container-appl
 
 ---
 
-# AWS Copilot CLI
+## AWS Copilot CLI
 https://aws.github.io/copilot-cli/ja/docs/overview/
 
-# Copilotチートシート
-## log
+## Copilotチートシート
+### log
 
 ```
 copilot svc logs --follow
 ```
 
-# CI/CD パイプラインを自動的に構築し、Git リポジトリへのコードのプッシュだけでデプロイできるようにする
+## CI/CD パイプラインを自動的に構築し、Git リポジトリへのコードのプッシュだけでデプロイできるようにする
 TBD
 
