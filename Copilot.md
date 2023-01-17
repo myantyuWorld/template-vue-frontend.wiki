@@ -6,9 +6,15 @@ https://aws.github.io/copilot-cli/ja/docs/overview/
 
 ## Copilotチートシート
 ### log
-
+https://aws.github.io/copilot-cli/docs/commands/svc-logs/
 ```
 copilot svc logs --follow
+```
+
+### deploy
+https://aws.github.io/copilot-cli/ja/docs/commands/svc-deploy/
+```
+copilot svc deploy
 ```
 
 ## CI/CD パイプラインを自動的に構築し、Git リポジトリへのコードのプッシュだけでデプロイできるようにする
