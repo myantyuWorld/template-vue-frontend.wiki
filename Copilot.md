@@ -5,10 +5,10 @@ https://github.com/myantyuWorld/template-vue-frontend/issues/12#issue-1535928263
 https://aws.github.io/copilot-cli/ja/docs/overview/
 
 ## Copilotチートシート
-### log
-https://aws.github.io/copilot-cli/docs/commands/svc-logs/
+### init
+※最初の１回だけでOK
 ```
-copilot svc logs --follow
+copilot init -n {name}
 ```
 
 ### deploy
@@ -16,6 +16,14 @@ https://aws.github.io/copilot-cli/ja/docs/commands/svc-deploy/
 ```
 copilot svc deploy
 ```
+
+### log
+https://aws.github.io/copilot-cli/docs/commands/svc-logs/
+```
+copilot svc logs --follow
+```
+
+
 
 ## CI/CD パイプラインを自動的に構築し、Git リポジトリへのコードのプッシュだけでデプロイできるようにする
 https://qiita.com/methimo/items/bd08ec0766dfa739e922#3-codepipeline%E3%82%92%E4%BD%9C%E6%88%90%E3%81%97%E3%81%A6cicd%E3%81%A3%E3%81%BD%E3%81%8F%E3%81%99%E3%82%8B
