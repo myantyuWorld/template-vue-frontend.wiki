@@ -6,13 +6,15 @@ https://aws.github.io/copilot-cli/ja/docs/overview/
 
 ## Copilotチートシート
 ### init
-※最初の１回だけでOK
+※ 最初の１回だけでOK
+※ 試しに作って、ローカルにcopilotディレクトリがある状態でまたやると、作成済みのmanifest.ymlを使って作成できる
 ```
 copilot init -n {name}
 ```
 
 ### deploy
 https://aws.github.io/copilot-cli/ja/docs/commands/svc-deploy/
+manifest.ymlや、ソースを変更したら、これを実行することで、最新化できる
 ```
 copilot svc deploy
 ```
