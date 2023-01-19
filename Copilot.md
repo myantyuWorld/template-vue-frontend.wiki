@@ -1,4 +1,8 @@
-# アーキテクチャ
+# AWS Copilot の考え方
+https://aws.amazon.com/jp/builders-flash/202212/apprunner-deploy-copilot-cli/?awsf.filter-name=*all
+![image](https://user-images.githubusercontent.com/26809782/213391899-04cf5cc0-1966-4719-a52e-334c281c3003.png)
+
+# Copilotを用いてデプロイした結果のAWSアーキテクチャ
 https://docs.aws.amazon.com/ja_jp/prescriptive-guidance/latest/patterns/deploy-a-clustered-application-to-amazon-ecs-by-using-aws-copilot.html
 ![image](https://user-images.githubusercontent.com/26809782/213385568-7a688e79-93e1-49bd-95aa-ac6de9100b25.png)
 
